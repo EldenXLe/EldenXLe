@@ -4,6 +4,8 @@ Desenvolvedor **Front-end** formado em **Análise e Desenvolvimento de Sistemas*
 
 Construo interfaces web com **React, JavaScript e Tailwind CSS**: aplicações com estado global, rotas protegidas, consumo de APIs REST e layouts responsivos. Antes de programar em tempo integral, trabalhei quase três anos com um **sistema ERP**, investigando falhas, analisando integrações via API e resolvendo problemas de emissão fiscal. É dessa experiência que vem o meu cuidado com regras de negócio e com o que acontece quando o sistema falha.
 
+Hoje cuido da TI de uma malharia, onde desenvolvi um **aplicativo desktop offline** para organizar clientes, fichas técnicas e pedidos, com cálculo de custo pela matéria-prima, impressão no modelo da empresa e backup.
+
 Busco minha primeira oportunidade como **Desenvolvedor Front-end / Web Júnior**.
 
 ### Tecnologias
@@ -25,9 +27,15 @@ Busco minha primeira oportunidade como **Desenvolvedor Front-end / Web Júnior**
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
 
+**Desktop**
+<br>
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=9FEAF9)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
 **Banco de dados**
 <br>
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
 **Ferramentas**
@@ -44,10 +52,11 @@ Busco minha primeira oportunidade como **Desenvolvedor Front-end / Web Júnior**
 
 | Projeto | O que faz | Stack | Links |
 |---|---|---|---|
+| **Arquivo Malharia** | App desktop offline para uma malharia: clientes com dados fiscais e validação de CNPJ, fichas técnicas com custo pela matéria-prima, pedidos impressos, exportação para Excel e backup em .zip | Electron, Node.js, SQLite, pdf.js, ExcelJS | Projeto interno · código privado · [Telas no portfólio](https://meu-portfolio-leandro-rodrigues.vercel.app/#projetos) |
 | **FinanceFlow** | Controle financeiro com dashboard, CRUD de transações com filtros, importação de extratos OFX e relatórios | React 19, Context API, React Router, Recharts, Tailwind | [Código](https://github.com/EldenXLe/Gerenciamento-Financeiro) · [Demo](https://gerenciamento-financeiro-six.vercel.app) |
+| **Caderneta** | Controle de gastos que funciona sem internet e se instala como app: orçamento por categoria, assinaturas, OFX, backup e CSV | React, Vite, PWA, Vitest, Playwright | [Código](https://github.com/EldenXLe/caderneta-gastos) · [Demo](https://caderneta-gastos.vercel.app) |
+| **Pokédex** | Os 1025 Pokémon com busca, filtro por tipo, status, fraquezas e evoluções | JavaScript puro, PokéAPI | [Código](https://github.com/EldenXLe/Pokedex) · [Demo](https://pokedex-rho-khaki-63.vercel.app) |
 | **Consulta Clima** | Clima da localização atual e busca por cidade, com tratamento de erros | React, Geolocation API, OpenWeather API | [Código](https://github.com/EldenXLe/Consulta-Clima) · [Demo](https://consulta-clima-ten.vercel.app) |
-| **Pokédex** | Catálogo paginado com detalhes e cadeia de evolução | JavaScript puro, PokéAPI | [Código](https://github.com/EldenXLe/Pokedex) · [Demo](https://pokedex-rho-khaki-63.vercel.app) |
-| **Gastos Residenciais** | Teste técnico: finanças por morador, com regras de negócio e totais | React, React Router | [Código](https://github.com/EldenXLe/Gastos-residenciais) · [Demo](https://gastos-residenciais.vercel.app) |
 | **Loja de Materiais** | Landing page responsiva com orçamento pelo WhatsApp | React, Vite, Tailwind | [Código](https://github.com/EldenXLe/LandingMaterials) · [Demo](https://landing-materials.vercel.app) |
 
 ### Contato
